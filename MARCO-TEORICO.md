@@ -1,0 +1,3 @@
+Un semáforo inteligente es un sistema de control del tráfico que utiliza sensores, cámaras y microcontroladores para adaptarse en tiempo real a las condiciones del entorno. Estos dispositivos son una evolución de los semáforos tradicionales y permiten detectar peatones, vehículos y condiciones de tráfico, optimizando así la seguridad y eficiencia vial.
+  En ciudades de países como Alemania y Japón ya se implementan estos sistemas en zonas escolares, reduciendo significativamente los accidentes. En Medellín, aunque existen planes de movilidad, aún hay carencia de soluciones tecnológicas adaptadas al entorno escolar.
+
