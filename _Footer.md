@@ -1,6 +1,4 @@
 
-
-[Tabulacion_Encuestas_Actualizada_ (1).xlsx](https://github.com/user-attachments/files/22145035/Tabulacion_Encuestas_Actualizada_.1.xlsx)
 ![qqqq](https://github.com/user-attachments/assets/4249d6d0-49e7-476a-8c88-baf2eedf11d5)
 ![fff](https://github.com/user-attachments/assets/a71bffa1-1d87-42cd-81b5-a932dc57f36e)
 ![ddd](https://github.com/user-attachments/assets/b48bbb27-46ca-4c8a-a769-440616f2c102)
@@ -12,3 +10,5 @@
 ![rrrr](https://github.com/user-attachments/assets/a2a53583-c68a-42a5-8680-7e9bfed77a37)
 ![tttt](https://github.com/user-attachments/assets/6ead255c-e452-4760-96bc-d0fa1e67befe)
 ![yyyy](https://github.com/user-attachments/assets/c736b120-8c33-4087-9b77-64bf572e9bb3)
+![uuu](https://github.com/user-attachments/assets/b318c785-46fa-46a5-a361-6594275bbbef)
+![iiii](https://github.com/user-attachments/assets/1249a90f-400d-4253-9dc6-136905a6ef37)
