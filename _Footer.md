@@ -1,5 +1,4 @@
 
-![qqqq](https://github.com/user-attachments/assets/4249d6d0-49e7-476a-8c88-baf2eedf11d5)
 ![fff](https://github.com/user-attachments/assets/a71bffa1-1d87-42cd-81b5-a932dc57f36e)
 ![ddd](https://github.com/user-attachments/assets/b48bbb27-46ca-4c8a-a769-440616f2c102)
 ![aaa](https://github.com/user-attachments/assets/f8f0a329-23fd-4011-a980-594be5fde30e)
