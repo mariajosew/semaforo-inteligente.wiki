@@ -11,3 +11,5 @@
 ![yyyy](https://github.com/user-attachments/assets/c736b120-8c33-4087-9b77-64bf572e9bb3)
 ![uuu](https://github.com/user-attachments/assets/b318c785-46fa-46a5-a361-6594275bbbef)
 ![iiii](https://github.com/user-attachments/assets/1249a90f-400d-4253-9dc6-136905a6ef37)
+
+[Tabulacion_Encuestas_Actualizada_ (1).xlsx](https://github.com/user-attachments/files/22145035/Tabulacion_Encuestas_Actualizada_.1.xlsx)
